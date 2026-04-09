@@ -1,0 +1,15 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfvars
+tfplan
+
+# Secrets
+*.pem
+
+# Mac
+.DS_Store
+
+# Node
+node_modules/
